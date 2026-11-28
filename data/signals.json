@@ -10,9 +10,9 @@
     },
     "btc": {
       "asof": "2026-11-28",
-      "previous": 61642.988514561606,
+      "previous": 59803.18443197723,
       "source": "CoinGecko (bitcoin)",
-      "value": 59756.0
+      "value": 59308.0
     },
     "dow": {
       "asof": "2026-11-27",
@@ -28,9 +28,9 @@
     },
     "eth": {
       "asof": "2026-11-28",
-      "previous": 1732.4663621512964,
+      "previous": 1669.107791757203,
       "source": "CoinGecko (ethereum)",
-      "value": 1656.91
+      "value": 1645.84
     },
     "eurusd": {
       "asof": "2026-11-27",
@@ -85,9 +85,9 @@
     },
     "sol": {
       "asof": "2026-11-28",
-      "previous": 73.19389206377795,
+      "previous": 71.99156044592013,
       "source": "CoinGecko (solana)",
-      "value": 71.17
+      "value": 70.46
     },
     "sp500": {
       "asof": "2026-11-27",
@@ -131,5 +131,5 @@
       "value": 3639.60009765625
     }
   },
-  "updatedAt": "2026-11-28T07:54:45Z"
+  "updatedAt": "2026-11-28T20:10:00Z"
 }
