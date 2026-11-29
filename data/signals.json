@@ -6,13 +6,13 @@
       "asof": "2026-11-27",
       "previous": 94.61000061035156,
       "source": "Yahoo (BZ=F)",
-      "value": 95.44000244140625
+      "value": 90.83999633789062
     },
     "btc": {
-      "asof": "2026-11-28",
-      "previous": 59803.18443197723,
+      "asof": "2026-11-29",
+      "previous": 59671.92850569179,
       "source": "CoinGecko (bitcoin)",
-      "value": 59308.0
+      "value": 59570.0
     },
     "dow": {
       "asof": "2026-11-27",
@@ -27,10 +27,10 @@
       "value": 104.01000213623047
     },
     "eth": {
-      "asof": "2026-11-28",
-      "previous": 1669.107791757203,
+      "asof": "2026-11-29",
+      "previous": 1654.6147089111091,
       "source": "CoinGecko (ethereum)",
-      "value": 1645.84
+      "value": 1652.79
     },
     "eurusd": {
       "asof": "2026-11-27",
@@ -42,7 +42,7 @@
       "asof": "2026-11-27",
       "previous": -13.92682068979371,
       "source": "Yahoo (GC=F, 30d % change)",
-      "value": -12.72151717168997
+      "value": -12.028490585589726
     },
     "in10y": null,
     "india_5y_cds": null,
@@ -56,7 +56,7 @@
       "asof": "2026-11-27",
       "previous": 105095.6815263808,
       "source": "derived (XAUUSD * USDINR)",
-      "value": 108812.96487727428
+      "value": 109676.98399319644
     },
     "nasdaq100": {
       "asof": "2026-11-27",
@@ -78,16 +78,16 @@
       "value": 0.36410340340688224
     },
     "sbi_1y_mclr": {
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "previous": null,
       "source": "sbi.co.in (MCLR page)",
       "value": 8.85
     },
     "sol": {
-      "asof": "2026-11-28",
-      "previous": 71.99156044592013,
+      "asof": "2026-11-29",
+      "previous": 71.14282796955743,
       "source": "CoinGecko (solana)",
-      "value": 70.46
+      "value": 71.09
     },
     "sp500": {
       "asof": "2026-11-27",
@@ -101,7 +101,7 @@
     "us30y": null,
     "us_ig_oas": null,
     "usdinr": {
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "previous": 92.44989776611328,
       "source": "Yahoo (USDINR=X)",
       "value": 92.98999786376953
@@ -128,8 +128,8 @@
       "asof": "2026-11-27",
       "previous": 3535.800048828125,
       "source": "Yahoo (GC=F)",
-      "value": 3639.60009765625
+      "value": 3668.5
     }
   },
-  "updatedAt": "2026-11-28T20:10:00Z"
+  "updatedAt": "2026-11-29T07:32:45Z"
 }
