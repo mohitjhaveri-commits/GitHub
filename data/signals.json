@@ -3,170 +3,170 @@
     "aa_aaa_spread": null,
     "aaa_5y_corp_bond_yield": null,
     "brent": {
-      "asof": "2026-12-14",
-      "previous": 84.7699966430664,
+      "asof": "2026-12-15",
+      "previous": 84.77999877929688,
       "source": "Yahoo (BZ=F)",
-      "value": 85.52999877929688
+      "value": 82.66000366210938
     },
     "btc": {
-      "asof": "2026-12-14",
-      "previous": 47874.134022857565,
+      "asof": "2026-12-15",
+      "previous": 46922.226691274744,
       "source": "CoinGecko (bitcoin)",
-      "value": 46893.0
+      "value": 45854.0
     },
     "dow": {
-      "asof": "2026-12-11",
-      "previous": 49148.58984375,
+      "asof": "2026-12-14",
+      "previous": 48993.87890625,
       "source": "Yahoo (^DJI)",
-      "value": 48993.87890625
+      "value": 48499.55078125
     },
     "dxy": {
-      "asof": "2026-12-14",
-      "previous": 105.51000213623047,
+      "asof": "2026-12-15",
+      "previous": 105.91999816894531,
       "source": "Yahoo (DX-Y.NYB)",
-      "value": 105.76899719238281
+      "value": 106.02799987792969
     },
     "eth": {
-      "asof": "2026-12-14",
-      "previous": 1482.267079393841,
+      "asof": "2026-12-15",
+      "previous": 1454.127229108831,
       "source": "CoinGecko (ethereum)",
-      "value": 1453.51
+      "value": 1398.36
     },
     "eurusd": {
-      "asof": "2026-12-14",
-      "previous": 1.0761945247650146,
+      "asof": "2026-12-15",
+      "previous": 1.0784927606582642,
       "source": "Yahoo (EURUSD=X)",
-      "value": 1.0764262676239014
+      "value": 1.0736525058746338
     },
     "gold_30d_pct": {
-      "asof": "2026-12-14",
-      "previous": -7.136477604333269,
+      "asof": "2026-12-15",
+      "previous": -5.368175893966485,
       "source": "Yahoo (GC=F, 30d % change)",
-      "value": -4.373028399562327
+      "value": -6.547262698774782
     },
     "in10y": {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "previous": null,
       "source": "economictimes.indiatimes.com (median plausible)",
-      "value": 6.75
+      "value": 7.1934
     },
     "ind_us_10y_spread": {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "previous": null,
       "source": "derived (in10y - us10y)",
-      "value": 1.8200000000000003
+      "value": 2.3133999999999997
     },
     "india_5y_cds": null,
     "indiavix": {
-      "asof": "2026-12-14",
-      "previous": 14.850000381469727,
+      "asof": "2026-12-15",
+      "previous": 14.970000267028809,
       "source": "Yahoo (^INDIAVIX)",
-      "value": 14.967499732971191
+      "value": 14.244999885559082
     },
     "mcx_gold_inr_10g": {
-      "asof": "2026-12-14",
-      "previous": 111631.55397215424,
+      "asof": "2026-12-15",
+      "previous": 109585.39536098344,
       "source": "derived (XAUUSD * USDINR)",
-      "value": 110505.61807281828
+      "value": 109668.72540454999
     },
     "nasdaq100": {
-      "asof": "2026-12-11",
-      "previous": 25980.119140625,
+      "asof": "2026-12-14",
+      "previous": 26312.849609375,
       "source": "Yahoo (^NDX)",
-      "value": 26312.849609375
+      "value": 25951.630859375
     },
     "nhb_refi_rate": null,
     "nifty": {
-      "asof": "2026-12-14",
-      "previous": 25921.80078125,
+      "asof": "2026-12-15",
+      "previous": 25931.5,
       "source": "Yahoo (^NSEI)",
-      "value": 25931.5
+      "value": 25900.599609375
     },
     "nifty_wk_pct": {
-      "asof": "2026-12-14",
-      "previous": 0.8673538059485005,
+      "asof": "2026-12-15",
+      "previous": 0.03973882983989788,
       "source": "Yahoo (^NSEI, 5d % change)",
-      "value": 0.03973882983989788
+      "value": -0.1339870120256205
     },
     "sbi_1y_mclr": {
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "previous": null,
       "source": "sbi.co.in (MCLR page)",
       "value": 8.85
     },
     "sol": {
-      "asof": "2026-12-14",
-      "previous": 57.46271169204035,
+      "asof": "2026-12-15",
+      "previous": 57.61785081241932,
       "source": "CoinGecko (solana)",
-      "value": 57.6
+      "value": 56.3
     },
     "sp500": {
-      "asof": "2026-12-11",
-      "previous": 7046.56982421875,
+      "asof": "2026-12-14",
+      "previous": 7066.169921875,
       "source": "Yahoo (^GSPC)",
-      "value": 7066.169921875
+      "value": 6984.580078125
     },
     "tbill_3m_yield": null,
     "us10y": {
-      "asof": "2026-12-10",
-      "previous": 4.92,
+      "asof": "2026-12-11",
+      "previous": 4.93,
       "source": "FRED (DGS10)",
-      "value": 4.93
+      "value": 4.88
     },
     "us10y_2y_spread": {
-      "asof": "2026-12-10",
-      "previous": 0.13999999999999968,
+      "asof": "2026-12-11",
+      "previous": 0.14999999999999947,
       "source": "derived (us10y - us2y)",
-      "value": 0.14999999999999947
+      "value": 0.13999999999999968
     },
     "us2y": {
-      "asof": "2026-12-10",
+      "asof": "2026-12-11",
       "previous": 4.78,
       "source": "FRED (DGS2)",
-      "value": 4.78
+      "value": 4.74
     },
     "us30y": {
-      "asof": "2026-12-10",
-      "previous": 5.31,
+      "asof": "2026-12-11",
+      "previous": 5.3,
       "source": "FRED (DGS30)",
-      "value": 5.3
+      "value": 5.26
     },
     "us_ig_oas": {
-      "asof": "2026-12-10",
-      "previous": 0.95,
+      "asof": "2026-12-11",
+      "previous": 0.97,
       "source": "FRED (BAMLC0A0CM)",
-      "value": 0.97
+      "value": 0.99
     },
     "usdinr": {
-      "asof": "2026-12-14",
-      "previous": 92.74600219726562,
+      "asof": "2026-12-15",
+      "previous": 92.38099670410156,
       "source": "Yahoo (USDINR=X)",
-      "value": 92.16999816894531
+      "value": 91.98999786376953
     },
     "usdjpy": {
-      "asof": "2026-12-14",
-      "previous": 161.55999755859375,
+      "asof": "2026-12-15",
+      "previous": 161.41000366210938,
       "source": "Yahoo (USDJPY=X)",
-      "value": 161.7969970703125
+      "value": 162.04600524902344
     },
     "vix": {
-      "asof": "2026-12-14",
-      "previous": 23.25,
+      "asof": "2026-12-15",
+      "previous": 24.610000610351562,
       "source": "Yahoo (^VIX)",
-      "value": 23.329999923706055
+      "value": 23.540000915527344
     },
     "wti": {
-      "asof": "2026-12-14",
-      "previous": 77.19999694824219,
+      "asof": "2026-12-15",
+      "previous": 77.5199966430664,
       "source": "Yahoo (CL=F)",
-      "value": 77.93000030517578
+      "value": 76.88999938964844
     },
     "xauusd": {
-      "asof": "2026-12-14",
-      "previous": 3743.699951171875,
+      "asof": "2026-12-15",
+      "previous": 3689.60009765625,
       "source": "Yahoo (GC=F)",
-      "value": 3729.10009765625
+      "value": 3708.10009765625
     }
   },
-  "updatedAt": "2026-12-14T14:12:45Z"
+  "updatedAt": "2026-12-15T13:58:50Z"
 }
