@@ -10,9 +10,9 @@
     },
     "btc": {
       "asof": "2026-12-19",
-      "previous": 44514.880949977145,
+      "previous": 45329.699540641865,
       "source": "CoinGecko (bitcoin)",
-      "value": 47141.0
+      "value": 47005.0
     },
     "dow": {
       "asof": "2026-12-18",
@@ -28,9 +28,9 @@
     },
     "eth": {
       "asof": "2026-12-19",
-      "previous": 1439.3254760327927,
+      "previous": 1492.2068564827402,
       "source": "CoinGecko (ethereum)",
-      "value": 1562.5
+      "value": 1557.85
     },
     "eurusd": {
       "asof": "2026-12-19",
@@ -96,9 +96,9 @@
     },
     "sol": {
       "asof": "2026-12-19",
-      "previous": 55.303909797198784,
+      "previous": 56.75722926077093,
       "source": "CoinGecko (solana)",
-      "value": 60.39
+      "value": 60.08
     },
     "sp500": {
       "asof": "2026-12-18",
@@ -113,7 +113,18 @@
       "source": "FRED (DGS10)",
       "value": 4.99
     },
-    "us2y": null,
+    "us10y_2y_spread": {
+      "asof": "2026-12-17",
+      "previous": 0.1900000000000004,
+      "source": "derived (us10y - us2y)",
+      "value": 0.1800000000000006
+    },
+    "us2y": {
+      "asof": "2026-12-17",
+      "previous": 4.71,
+      "source": "FRED (DGS2)",
+      "value": 4.81
+    },
     "us30y": null,
     "us_ig_oas": {
       "asof": "2026-12-17",
@@ -152,5 +163,5 @@
       "value": 3677.89990234375
     }
   },
-  "updatedAt": "2026-12-19T12:15:17Z"
+  "updatedAt": "2026-12-19T17:11:56Z"
 }
