@@ -6,13 +6,13 @@
       "asof": "2026-12-18",
       "previous": 89.66000366210938,
       "source": "Yahoo (BZ=F)",
-      "value": 90.0199966430664
+      "value": 87.80000305175781
     },
     "btc": {
-      "asof": "2026-12-19",
-      "previous": 45583.59178543864,
+      "asof": "2026-12-20",
+      "previous": 46866.86784007243,
       "source": "CoinGecko (bitcoin)",
-      "value": 47238.0
+      "value": 46345.0
     },
     "dow": {
       "asof": "2026-12-18",
@@ -27,10 +27,10 @@
       "value": 106.29000091552734
     },
     "eth": {
-      "asof": "2026-12-19",
-      "previous": 1495.3398453497082,
+      "asof": "2026-12-20",
+      "previous": 1556.7470290506637,
       "source": "CoinGecko (ethereum)",
-      "value": 1558.79
+      "value": 1543.62
     },
     "eurusd": {
       "asof": "2026-12-19",
@@ -45,13 +45,13 @@
       "value": -10.58952467864957
     },
     "in10y": {
-      "asof": "2026-12-19",
+      "asof": "2026-12-20",
       "previous": null,
       "source": "economictimes.indiatimes.com",
       "value": 7.1934
     },
     "ind_us_10y_spread": {
-      "asof": "2026-12-19",
+      "asof": "2026-12-20",
       "previous": null,
       "source": "derived (in10y - us10y)",
       "value": 2.2033999999999994
@@ -89,16 +89,16 @@
       "value": -0.7455114775042303
     },
     "sbi_1y_mclr": {
-      "asof": "2026-12-19",
+      "asof": "2026-12-20",
       "previous": null,
       "source": "sbi.co.in (MCLR page)",
       "value": 8.85
     },
     "sol": {
-      "asof": "2026-12-19",
-      "previous": 57.22860308898638,
+      "asof": "2026-12-20",
+      "previous": 59.627766105232226,
       "source": "CoinGecko (solana)",
-      "value": 60.23
+      "value": 59.28
     },
     "sp500": {
       "asof": "2026-12-18",
@@ -113,18 +113,7 @@
       "source": "FRED (DGS10)",
       "value": 4.99
     },
-    "us10y_2y_spread": {
-      "asof": "2026-12-17",
-      "previous": 0.1900000000000004,
-      "source": "derived (us10y - us2y)",
-      "value": 0.1800000000000006
-    },
-    "us2y": {
-      "asof": "2026-12-17",
-      "previous": 4.71,
-      "source": "FRED (DGS2)",
-      "value": 4.81
-    },
+    "us2y": null,
     "us30y": null,
     "us_ig_oas": {
       "asof": "2026-12-17",
@@ -133,7 +122,7 @@
       "value": 0.99
     },
     "usdinr": {
-      "asof": "2026-12-19",
+      "asof": "2026-12-20",
       "previous": 92.29509735107422,
       "source": "Yahoo (USDINR=X)",
       "value": 92.30999755859375
@@ -154,7 +143,7 @@
       "asof": "2026-12-18",
       "previous": 81.51000213623047,
       "source": "Yahoo (CL=F)",
-      "value": 81.25
+      "value": 80.69000244140625
     },
     "xauusd": {
       "asof": "2026-12-18",
@@ -163,5 +152,5 @@
       "value": 3677.89990234375
     }
   },
-  "updatedAt": "2026-12-19T21:22:41Z"
+  "updatedAt": "2026-12-20T05:06:38Z"
 }
