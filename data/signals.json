@@ -9,10 +9,10 @@
       "value": 90.80000305175781
     },
     "btc": {
-      "asof": "2026-12-25",
-      "previous": 49048.89317935363,
+      "asof": "2026-12-26",
+      "previous": 49656.577609695996,
       "source": "CoinGecko (bitcoin)",
-      "value": 49866.0
+      "value": 48954.0
     },
     "dow": {
       "asof": "2026-12-24",
@@ -27,16 +27,16 @@
       "value": 106.05999755859375
     },
     "eth": {
-      "asof": "2026-12-25",
-      "previous": 1557.8579028617253,
+      "asof": "2026-12-26",
+      "previous": 1572.8871656922413,
       "source": "CoinGecko (ethereum)",
-      "value": 1587.35
+      "value": 1559.49
     },
     "eurusd": {
-      "asof": "2026-12-25",
-      "previous": 1.067463755607605,
+      "asof": "2026-12-24",
+      "previous": 1.070297122001648,
       "source": "Yahoo (EURUSD=X)",
-      "value": 1.0704345703125
+      "value": 1.067463755607605
     },
     "gold_30d_pct": {
       "asof": "2026-12-24",
@@ -78,16 +78,16 @@
       "value": -1.4803036189242116
     },
     "sbi_1y_mclr": {
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "previous": null,
       "source": "sbi.co.in (MCLR page)",
       "value": 8.85
     },
     "sol": {
-      "asof": "2026-12-25",
-      "previous": 60.95521891980053,
+      "asof": "2026-12-26",
+      "previous": 61.64447222513484,
       "source": "CoinGecko (solana)",
-      "value": 61.29
+      "value": 59.84
     },
     "sp500": {
       "asof": "2026-12-24",
@@ -127,16 +127,16 @@
       "value": 0.96
     },
     "usdinr": {
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "previous": 92.8489990234375,
       "source": "Yahoo (USDINR=X)",
       "value": 92.93000030517578
     },
     "usdjpy": {
-      "asof": "2026-12-25",
-      "previous": 161.8090057373047,
+      "asof": "2026-12-24",
+      "previous": 161.60899353027344,
       "source": "Yahoo (USDJPY=X)",
-      "value": 161.8000030517578
+      "value": 161.8090057373047
     },
     "vix": {
       "asof": "2026-12-24",
@@ -157,5 +157,5 @@
       "value": 3646.699951171875
     }
   },
-  "updatedAt": "2026-12-25T22:58:44Z"
+  "updatedAt": "2026-12-26T05:57:45Z"
 }
