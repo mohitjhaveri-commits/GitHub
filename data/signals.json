@@ -10,9 +10,9 @@
     },
     "btc": {
       "asof": "2027-01-01",
-      "previous": 50961.82249418423,
+      "previous": 49273.381157637836,
       "source": "CoinGecko (bitcoin)",
-      "value": 49336.0
+      "value": 49083.0
     },
     "dow": {
       "asof": "2026-12-31",
@@ -28,9 +28,9 @@
     },
     "eth": {
       "asof": "2027-01-01",
-      "previous": 1642.0683612234777,
+      "previous": 1588.230593519941,
       "source": "CoinGecko (ethereum)",
-      "value": 1601.41
+      "value": 1611.14
     },
     "eurusd": {
       "asof": "2027-01-01",
@@ -47,16 +47,16 @@
     "in10y": null,
     "india_5y_cds": null,
     "indiavix": {
-      "asof": "2027-01-01",
-      "previous": 13.369999885559082,
+      "asof": "2026-12-31",
+      "previous": 13.390000343322754,
       "source": "Yahoo (^INDIAVIX)",
-      "value": 13.3774995803833
+      "value": 13.369999885559082
     },
     "mcx_gold_inr_10g": {
       "asof": "2026-12-31",
       "previous": 106429.25757415757,
       "source": "derived (XAUUSD * USDINR)",
-      "value": 108279.12636892931
+      "value": 108183.73013632244
     },
     "nasdaq100": {
       "asof": "2026-12-31",
@@ -66,23 +66,28 @@
     },
     "nhb_refi_rate": null,
     "nifty": {
-      "asof": "2027-01-01",
-      "previous": 25309.900390625,
+      "asof": "2026-12-31",
+      "previous": 25078.650390625,
       "source": "Yahoo (^NSEI)",
-      "value": 25302.55078125
+      "value": 25309.900390625
     },
     "nifty_wk_pct": {
-      "asof": "2027-01-01",
-      "previous": -0.8465862625362376,
+      "asof": "2026-12-31",
+      "previous": -1.5179493582770973,
       "source": "Yahoo (^NSEI, 5d % change)",
-      "value": 0.08148450600742531
+      "value": -0.8465862625362376
     },
-    "sbi_1y_mclr": null,
+    "sbi_1y_mclr": {
+      "asof": "2027-01-01",
+      "previous": null,
+      "source": "sbi.co.in (MCLR page)",
+      "value": 8.85
+    },
     "sol": {
       "asof": "2027-01-01",
-      "previous": 61.05385883005478,
+      "previous": 59.4063020521707,
       "source": "CoinGecko (solana)",
-      "value": 60.1
+      "value": 60.8
     },
     "sp500": {
       "asof": "2026-12-31",
@@ -125,7 +130,7 @@
       "asof": "2027-01-01",
       "previous": 93.6812973022461,
       "source": "Yahoo (USDINR=X)",
-      "value": 93.63749694824219
+      "value": 93.55500030517578
     },
     "usdjpy": {
       "asof": "2027-01-01",
@@ -152,5 +157,5 @@
       "value": 3596.699951171875
     }
   },
-  "updatedAt": "2027-01-01T06:59:20Z"
+  "updatedAt": "2027-01-01T19:54:44Z"
 }
